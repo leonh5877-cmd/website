@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Details</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f0f1a;
+    color:#fff;
+}
+
+/* Header */
+header{
+    background:#141428;
+    padding:15px 0;
+    border-bottom:3px solid #ff2e63;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+header h1{
+    float:left;
+    color:#ff2e63;
+}
+
+nav{
+    float:right;
+    margin-top:8px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff2e63;
+}
+
+/* Hero Section */
+.hero{
+    height:60vh;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1541560052-5e137f229371') no-repeat center center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:40px;
+    color:#ff2e63;
+}
+
+.hero p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* Anime Info Section */
+.anime-info{
+    padding:50px 0;
+}
+
+.anime-info .grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.anime-info img{
+    width:100%;
+    border-radius:10px;
+    box-shadow:0 0 15px #ff2e63;
+}
+
+.anime-info .details h3{
+    color:#ff2e63;
+    margin-bottom:15px;
+}
+
+.anime-info .details p{
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+/* Episodes */
+.episodes{
+    margin-top:30px;
+}
+
+.episodes h4{
+    color:#ff2e63;
+    margin-bottom:15px;
+}
+
+.episodes ul{
+    list-style:none;
+}
+
+.episodes ul li{
+    background:#1c1c2e;
+    padding:10px 15px;
+    margin-bottom:10px;
+    border-radius:5px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.episodes ul li:hover{
+    transform:scale(1.02);
+    box-shadow:0 0 10px #ff2e63;
+}
+
+/* Back Button */
+.back-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:10px 20px;
+    background:#ff2e63;
+    color:#fff;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#fff;
+    color:#000;
+}
+
+/* Footer */
+footer{
+    background:#141428;
+    text-align:center;
+    padding:20px;
+    border-top:3px solid #ff2e63;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header h1, nav{
+        float:none;
+        text-align:center;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+
+    .hero h2{
+        font-size:28px;
+    }
+
+    .anime-info .grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <h1>ANIME WORLD</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">Popular</a>
+            <a href="#">Genres</a>
+            <a href="#">Upcoming</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Naruto</h2>
+        <p>The story of a young ninja striving to become Hokage.</p>
+    </div>
+</section>
+
+<section class="anime-info container">
+    <div class="grid">
+        <img src="https://images.unsplash.com/photo-1603919433050-b1c0bb6e9bfc" alt="Naruto">
+        <div class="details">
+            <h3>About Naruto</h3>
+            <p>Naruto follows the journey of Naruto Uzumaki, a young ninja who seeks recognition and dreams of becoming the Hokage, the leader of his village. He faces many challenges, friendships, and epic battles.</p>
+
+            <div class="episodes">
+                <h4>Episodes</h4>
+                <ul>
+                    <li>Episode 1: Enter Naruto Uzumaki!</li>
+                    <li>Episode 2: The Worst Student</li>
+                    <li>Episode 3: Sasuke and Sakura</li>
+                    <li>Episode 4: Pass or Fail</li>
+                    <li>Episode 5: You Failed!</li>
+                </ul>
+            </div>
+
+            <a href="index.html" class="back-btn">← Back to Home</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Anime World | Fan Made Website</p>
+</footer>
+
+</body>
+</html>
